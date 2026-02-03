@@ -23,14 +23,14 @@ Student.init(
             type: DataTypes.STRING,
             allowNull: false,
             validate: {
-                length: [0,100],
+                len: [1,100],
             }
         },
         lastname: {
             type: DataTypes.STRING,
             allowNull: false,
             validate: {
-                length: [0,100],
+                len: [1,100],
             }
         },
         email: {
@@ -38,7 +38,7 @@ Student.init(
             allowNull: false,
             unique: true,
             validate: {
-                length: [0,255],
+                len: [1,255],
             }
         },
         birthDate: {
@@ -50,7 +50,7 @@ Student.init(
             allowNull: false,
             unique: true,
             validate: {
-                length: [0,20],
+                len: [1,20],
             }
         },
         createdAt: {

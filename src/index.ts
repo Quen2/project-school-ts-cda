@@ -1,10 +1,12 @@
 import express from 'express';
 import { sequelize} from './models/exports';
+import studentRouter from "./routes/StudentRouter";
 
 const app = express();
 const PORT = 3000
 
 app.use(express.json());
+app.use('/student', studentRouter);
 
 async function start(): Promise<void> {
 
